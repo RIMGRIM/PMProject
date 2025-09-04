@@ -1,0 +1,12 @@
+@{
+ViewData["Title"] = "Excel 匯入";
+}
+<h2>Excel 匯入</h2>
+@if (TempData["ResultMsg"] != null)
+{
+<div class="alert alert-info">@TempData["ResultMsg"]</div>
+}
+<form asp-action="Index" asp-controller="Upload" method="post" enctype="multipart/form-data">
+<input type="file" name="file" accept=".xlsx" />
+<button type="submit">上傳</button>
+</form>
