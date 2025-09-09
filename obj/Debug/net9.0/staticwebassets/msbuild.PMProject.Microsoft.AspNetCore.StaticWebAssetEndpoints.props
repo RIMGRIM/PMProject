@@ -760,13 +760,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PMProject.580tf4xyku.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"580tf4xyku"},{"Name":"integrity","Value":"sha256-ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080="},{"Name":"label","Value":"_content/PMProject/PMProject.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1127"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080=\u0022"},{"Name":"Last-Modified","Value":"Thu, 04 Sep 2025 09:23:37 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1127"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080=\u0022"},{"Name":"Last-Modified","Value":"Mon, 08 Sep 2025 07:00:27 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/PMProject/PMProject.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\PMProject.580tf4xyku.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1127"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080=\u0022"},{"Name":"Last-Modified","Value":"Thu, 04 Sep 2025 09:23:37 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1127"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022ZTVh0GYnDBVxNJxA9gJnExg57JEdDhQNFhB28sWz080=\u0022"},{"Name":"Last-Modified","Value":"Mon, 08 Sep 2025 07:00:27 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

@@ -456,6 +456,7 @@ C:\Users\andydoong\PMProject\obj\Debug\net9.0\PMProject.MvcApplicationPartsAssem
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\PMProject.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\PMProject.RazorAssemblyInfo.cache
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\PMProject.RazorAssemblyInfo.cs
+C:\Users\andydoong\PMProject\obj\Debug\net9.0\PMProject.sourcelink.json
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\scopedcss\bundle\PMProject.styles.css
 C:\Users\andydoong\PMProject\obj\Debug\net9.0\scopedcss\projectbundle\PMProject.bundle.scp.css
